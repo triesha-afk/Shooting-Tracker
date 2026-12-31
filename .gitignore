@@ -1,0 +1,4 @@
+.streamlit/secrets.toml
+tracker.db
+venv/
+__pycache__/
